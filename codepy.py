@@ -5,3 +5,4 @@ def est_pair(x):
         return False
 
 print(est_pair(4)) 
+print(Merci) 
